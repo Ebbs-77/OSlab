@@ -1,0 +1,11 @@
+target/
+*.o
+*.bin
+!bootloader/opensbi.bin
+!实验2/opensbi.bin
+os/src/link_app.S
+*.img
+*.elf
+*.iso
+.DS_Store
+Thumbs.db
